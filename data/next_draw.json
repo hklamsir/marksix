@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generated": "2026-12-03T22:07:32",
+    "generated": "2026-12-03T23:20:10",
     "source": "hkjc_sitecore_schedule + local_verified",
-    "latest_draw_no": "26/126",
-    "latest_draw_date": "2026-12-01",
+    "latest_draw_no": "26/127",
+    "latest_draw_date": "2026-12-03",
     "schedule_years": [
       "2025",
       "2026"
@@ -560,17 +560,17 @@
     }
   ],
   "next_draw": {
-    "draw_no": "26/127",
-    "draw_date": "2026-12-03",
-    "day_of_week": "四",
+    "draw_no": "26/128",
+    "draw_date": "2026-12-05",
+    "day_of_week": "六",
     "is_snowball": false,
     "snowball_name": null,
     "sales_close": "21:15",
     "draw_time": "21:30",
     "estimated_jackpot": null,
-    "jackpot_rollover": 8000000,
-    "jackpot_guarantee": 8000000,
-    "jackpot_is_rollover": true,
+    "jackpot_rollover": 0,
+    "jackpot_guarantee": 14000000,
+    "jackpot_is_rollover": false,
     "status": "ok"
   }
 }
