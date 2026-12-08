@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updated": "2026-12-06T03:40:47+08:00",
-  "total_draws": 3405,
+  "updated": "2026-12-09T06:47:25+08:00",
+  "total_draws": 3406,
   "latest_draw": "02/053",
   "era": "49號碼時代",
   "year_range": "2002-2026",
@@ -12,6 +12,58 @@
   "prizes_coverage": "3354/3354 期含派彩"
  },
  "draws": [
+  {
+   "draw_no": "26/129",
+   "date": "2026-12-08",
+   "day_of_week": "二",
+   "main_numbers": [
+    5,
+    8,
+    11,
+    34,
+    35,
+    43
+   ],
+   "special_number": 21,
+   "is_snowball": false,
+   "prizes": {
+    "頭獎": {
+     "amount": 0,
+     "winners": 0
+    },
+    "二獎": {
+     "amount": 356120,
+     "winners": 50
+    },
+    "三獎": {
+     "amount": 49200,
+     "winners": 965
+    },
+    "四獎": {
+     "amount": 9600,
+     "winners": 3395
+    },
+    "五獎": {
+     "amount": 640,
+     "winners": 54110
+    },
+    "六獎": {
+     "amount": 320,
+     "winners": 76029
+    },
+    "七獎": {
+     "amount": 40,
+     "winners": 981271
+    },
+    "_pool": {
+     "status": "Payout",
+     "total_investment": 52324243,
+     "jackpot": 8000000,
+     "unit_bet": 10,
+     "derived_first_prize_div": 13000000
+    }
+   }
+  },
   {
    "draw_no": "26/128",
    "date": "2026-12-05",
