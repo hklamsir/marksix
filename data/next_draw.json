@@ -1,67 +1,16 @@
 {
   "meta": {
-    "generated": "2026-12-16T14:06:13",
+    "generated": "2026-12-17T04:34:48",
     "source": "hkjc_sitecore_schedule + local_verified",
     "latest_draw_no": "26/132",
     "latest_draw_date": "2026-12-15",
     "schedule_years": [
       "2025",
-      "2026"
+      "2026",
+      "2027"
     ]
   },
   "schedule": [
-    {
-      "date": "2026-01-03",
-      "snowball": true
-    },
-    {
-      "date": "2026-01-06",
-      "snowball": false
-    },
-    {
-      "date": "2026-01-08",
-      "snowball": false
-    },
-    {
-      "date": "2026-01-10",
-      "snowball": false
-    },
-    {
-      "date": "2026-01-13",
-      "snowball": false
-    },
-    {
-      "date": "2026-01-15",
-      "snowball": false
-    },
-    {
-      "date": "2026-01-17",
-      "snowball": false
-    },
-    {
-      "date": "2026-01-20",
-      "snowball": false
-    },
-    {
-      "date": "2026-01-22",
-      "snowball": false
-    },
-    {
-      "date": "2026-01-24",
-      "snowball": false
-    },
-    {
-      "date": "2026-01-27",
-      "snowball": false
-    },
-    {
-      "date": "2026-01-29",
-      "snowball": false
-    },
-    {
-      "date": "2026-01-31",
-      "snowball": false
-    },
     {
       "date": "2026-02-03",
       "snowball": false
@@ -556,6 +505,58 @@
     },
     {
       "date": "2026-12-27",
+      "snowball": false
+    },
+    {
+      "date": "2027-01-02",
+      "snowball": true
+    },
+    {
+      "date": "2027-01-05",
+      "snowball": false
+    },
+    {
+      "date": "2027-01-07",
+      "snowball": false
+    },
+    {
+      "date": "2027-01-09",
+      "snowball": false
+    },
+    {
+      "date": "2027-01-12",
+      "snowball": false
+    },
+    {
+      "date": "2027-01-14",
+      "snowball": false
+    },
+    {
+      "date": "2027-01-16",
+      "snowball": false
+    },
+    {
+      "date": "2027-01-19",
+      "snowball": false
+    },
+    {
+      "date": "2027-01-21",
+      "snowball": false
+    },
+    {
+      "date": "2027-01-23",
+      "snowball": false
+    },
+    {
+      "date": "2027-01-26",
+      "snowball": false
+    },
+    {
+      "date": "2027-01-28",
+      "snowball": false
+    },
+    {
+      "date": "2027-01-30",
       "snowball": false
     }
   ],
