@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated": "2026-12-22T05:16:24",
+    "generated": "2026-12-23T02:29:58",
     "source": "hkjc_sitecore_schedule + local_verified",
     "latest_draw_no": "26/134",
     "latest_draw_date": "2026-12-19",
@@ -569,9 +569,9 @@
     "sales_close": "21:15",
     "draw_time": "21:30",
     "estimated_jackpot": null,
-    "jackpot_rollover": 4000000,
+    "jackpot_rollover": 0,
     "jackpot_guarantee": 8000000,
-    "jackpot_is_rollover": true,
+    "jackpot_is_rollover": false,
     "status": "ok"
   }
 }
